@@ -132,7 +132,7 @@ jobs:
         if: ${{ env.VERSION != 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           ref: refs/tags/${{ env.VERSION }}
           submodules: recursive
 
@@ -140,7 +140,7 @@ jobs:
         if: ${{ env.VERSION == 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           submodules: recursive
 
       # RustDesk 1.5.4+ compiles DRM capture into every Linux Flutter build
@@ -932,7 +932,7 @@ jobs:
         if: ${{ env.VERSION != 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           ref: refs/tags/${{ env.VERSION }}
           submodules: recursive
 
@@ -940,7 +940,7 @@ jobs:
         if: ${{ env.VERSION == 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           submodules: recursive
 
       - name: Set custom app version
@@ -1104,7 +1104,7 @@ jobs:
         if: ${{ env.VERSION != 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           ref: refs/tags/${{ env.VERSION }}
           submodules: recursive
 
@@ -1112,7 +1112,7 @@ jobs:
         if: ${{ env.VERSION == 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           submodules: recursive
 
       - name: Set custom app version

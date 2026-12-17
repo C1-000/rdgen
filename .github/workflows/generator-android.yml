@@ -182,7 +182,7 @@ jobs:
         if: ${{ env.VERSION != 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           ref: refs/tags/${{ env.VERSION }}
           submodules: recursive
        
@@ -190,7 +190,7 @@ jobs:
         if: ${{ env.VERSION == 'master' }}
         uses: actions/checkout@v7
         with:
-          repository: rustdesk/rustdesk
+          repository: C1-000/rustdesk
           submodules: recursive
 
       - name: Set custom app version
